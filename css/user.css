@@ -1,0 +1,38 @@
+.user {
+    margin-left: 265px;
+    width: 153px;
+    height: 32px;
+    opacity: 1;
+    display: flex;
+}
+
+.user__avatar {
+    width: 32px;
+    height: 32px;
+    gap: 10px;
+    opacity: 1;
+    border-radius: 16px;
+    border-width: 1px;
+}
+
+.user__name {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 12px;
+    width: 109px;
+    height: 22px;
+    opacity: 1;
+    font-family: 'Inter' sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 160%;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #3D3D3D;
+}
+
+.user-categories{
+    display: flex;
+    margin-left: 603px;
+}

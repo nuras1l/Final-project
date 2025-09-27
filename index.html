@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <header class="header">
+        <a href="" class="header__logo">
+            <img src="img/Logo.svg" alt="">
+        </a>
+        <nav class="header__nav">
+                <a href="./index.html" class="header__nav-link1">
+                    Новости
+                </a>
+
+                <a href="./categories.html" class="header__nav-link2">
+                    Категории
+                </a>   
+        </nav>
+
+        <div class="header__auth">
+            Войти
+        </div>
+
+    </header>
+
+    <main>
+        <div class="news-grid">
+            <article class="news-card">
+                    <img class="news-card__image" src="https://tengrinews.kz/userdata/news/2024/news_551682/thumb_b/photo_490428.jpeg.webp"
+                        alt="Пенсионные отчисления казахстанцев: Минтруда упразднит один из видов госуслуг">
+
+                <div class="news-card__content">
+                    <a class="news-card__link" href="./detail-news.html?id=1">
+                        <h2 class="news-card__title">
+                            Пенсионные отчисления казахстанцев: Минтруда упразднит один из видов госуслуг
+                        </h2>
+
+                        <p class="news-card__atributes">
+                            21.10.2024 г. • Спорт
+                        </p>
+                    </a>
+
+                    <div>
+                        <div class="news-card__author">
+                            <div class="user">
+                                <img class="user__avatar" src="https://i.pravatar.cc/150?u=admin@admin.com" alt="Аватар">
+                                
+                                <p class="user__name">
+                                    Администратор
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="news-card__actions">
+                            <a href="./edit-news.html?id=1" class="button1">
+                                Редактировать
+                            </a>
+
+                            <button type="button" 
+                                    class="button2" 
+                                    onclick="deleteNews (1)"
+                            >
+                                Удалить
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </article>
+        </div>
+    </main>
+    <script src="js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+.title {
+    width: 1328px;
+    height: 40px;
+    opacity: 1;
+    font-family: 'Inter' sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 125%;
+    letter-spacing: 0px;
+    color: #000000;
+    margin-left: 56px;
+    margin-top: 48px;
+}
+
+.categories-card {
+    background-color: aliceblue;
+    margin-top: 48px;
+    margin-left: 56px;
+    width: 1328px;
+    height: 414px;
+    gap: 16px;
+    opacity: 1;
+}
+
+.card1 {
+
+    width: 1328px;
+    height: 70px;
+    justify-content: space-between;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    opacity: 1;
+    border: 1px solid black;
+    display: flex;
+}
+
+.categories-title {
+    font-family: 'Inter' sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    width: 56;
+    height: 27;
+    opacity: 1;
+    color:#000000;
+    
+}
+
+.categories-button1{
+    margin-top: 0;
+    width: 140px;
+    height: 38px;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+    opacity: 1;
+    border-radius: 8px;
+    border-color: #0077B6;
+    background-color: #0077B6;
+    font-family: 'Inter' sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 160%;
+    letter-spacing: 0px;
+}
+
+.categories-button1:hover {
+    background-color: #005d8f;
+}
+
+
+.categories-button2 {
+    margin-top: 0;
+    width: 91px;
+    height: 38px;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    gap: 10px;
+    opacity: 1;
+    border-radius: 8px;
+    border-color:#C1121F;
+    background-color: #C1121F;
+    color: white;
+
+    
+}
+
+.categories-button2 :hover {
+
+    background-color: #9e030d;
+}
+
+.categories-card__actions{
+    width: 239px;
+    height: 38px;
+    gap: 8px;
+    opacity: 1;
+    }
